@@ -1,0 +1,62 @@
+@layer mobile {
+  body {
+    text-align: center;
+  }
+  .wrapper {
+    max-width: 375px;
+    margin: 0 auto;
+  }
+  header img {
+    max-width: 150px;
+  }
+  main {
+    margin-bottom: 4rem;
+  }
+  .date {
+    color: var(--tan);
+  }
+  .club {
+    color: var(--lime);
+    font-size: var(--h5);
+  }
+  .imggroup {
+    margin-top: 2rem;
+  }
+  .star {
+    width: 18px;
+  }
+}
+@layer tablet {
+  @media (min-width: 800px) {
+    .wrapper {
+      max-width: 800px;
+    }
+    main {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+    }
+    main h1 {
+      /* grid-row-start grid-column-start grid-row-end grid-column-end*/
+      grid-area: 1 / 1 / 2 / 4;
+    }
+    aside {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+    }
+  }
+}
+@layer desktop {
+  @media (min-width: 980px) {
+    .wrapper {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 0 2rem;
+    }
+    main {
+      display: block;
+      grid-area: 1/2/5/3;
+      padding-top: 9rem;
+    }
+  }
+}

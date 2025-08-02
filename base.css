@@ -13,8 +13,12 @@
     --teal: #2e6d81;
     --cyan: #7de6f4;
     --black: #050d14;
+    --gradient: linear-gradient(180deg, var(--black), 0%, var(--teal));
 
     --ff-main: 'Poppins', 'sans-serif';
+    --ff-serif: 'Cormorant Garamond', serif;
+    --ff-cursive: 'Pacifico', cursive;
+
     /* font scale */
     --base-size: 1rem;
     --scale: 1.25;
@@ -29,6 +33,9 @@
     --sm-font-size: calc(var(--base-size) / var(--scale));
     --xs-font-size: calc(var(--sm-font-size) / var(--scale));
   }
+  [role='list'] {
+    list-style-type: none;
+  }
   body {
     background-color: var(--teal);
     font-family: var(--ff-main);
@@ -38,7 +45,6 @@
     font-size: var(--base-size);
     margin: 0rem;
     padding: 0;
-    text-align: center;
   }
   h1,
   h2,
@@ -84,6 +90,15 @@
   img {
     width: 100%;
     max-width: 100%;
+  }
+  header {
+    margin-top: 2rem;
+    margin-bottom: 3rem;
+    text-align: center;
+  }
+  footer {
+    text-transform: uppercase;
+    margin-top: 5rem;
   }
   figure {
     margin: 0;
@@ -138,76 +153,5 @@
   }
   .black {
     background-color: var(--black);
-  }
-}
-@layer mobile {
-  .wrapper {
-    max-width: 375px;
-    margin: 0 auto;
-  }
-  header {
-    margin-top: 2rem;
-    margin-bottom: 3rem;
-    text-align: center;
-  }
-  header img {
-    max-width: 150px;
-  }
-  main {
-    margin-bottom: 4rem;
-  }
-  .date {
-    color: var(--tan);
-  }
-  .club {
-    color: var(--lime);
-    font-size: var(--h5);
-  }
-  .imggroup {
-    margin-top: 2rem;
-  }
-  .star {
-    width: 18px;
-  }
-  footer {
-    text-transform: uppercase;
-    margin-top: 5rem;
-  }
-}
-@layer tablet {
-  @media (min-width: 800px) {
-    .wrapper {
-      max-width: 800px;
-    }
-    main {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-    }
-    main h1 {
-      /* grid-row-start grid-column-start grid-row-end grid-column-end*/
-      grid-area: 1 / 1 / 2 / 4;
-    }
-    aside {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 2rem;
-    }
-  }
-}
-@layer desktop {
-  @media (min-width: 980px) {
-    .wrapper {
-      display: grid;
-      grid-template-columns: 2fr 1fr;
-      gap: 0 2rem;
-    }
-    /* .wrapper > * {
-      border: 1px solid white;
-    } */
-    main {
-      display: block;
-      grid-area: 1/2/5/3;
-      padding-top: 9rem;
-    }
   }
 }
