@@ -1,0 +1,213 @@
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+@layer base {
+  :root {
+    --lime: #a4ffa2;
+    --magenta: #f47dda;
+    --magenta50: #f47dda80;
+    --white: #ffffff;
+    --tan: #cec5b4;
+    --teal: #2e6d81;
+    --cyan: #7de6f4;
+    --black: #050d14;
+
+    --ff-main: 'Poppins', 'sans-serif';
+    /* font scale */
+    --base-size: 1rem;
+    --scale: 1.25;
+    --xl-font-size: calc(var(--lg-font-size) * var(--scale));
+    --lg-font-size: calc(var(--h1) * var(--scale));
+    --h1: calc(var(--h2) * var(--scale));
+    --h2: calc(var(--h3) * var(--scale));
+    --h3: calc(var(--h4) * var(--scale));
+    --h4: calc(var(--h5) * var(--scale));
+    --h5: calc(var(--h6) * var(--scale));
+    --h6: var(--base-size);
+    --sm-font-size: calc(var(--base-size) / var(--scale));
+    --xs-font-size: calc(var(--sm-font-size) / var(--scale));
+  }
+  body {
+    background-color: var(--teal);
+    font-family: var(--ff-main);
+    font-weight: 300;
+    line-height: 1.75;
+    color: var(--white);
+    font-size: var(--base-size);
+    margin: 0rem;
+    padding: 0;
+    text-align: center;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    margin: 3rem 0 1.38rem;
+    font-weight: 300;
+    line-height: 1.3;
+  }
+  h1,
+  .h1 {
+    font-size: var(--h1);
+  }
+  h2,
+  .h2 {
+    font-size: var(--h2);
+  }
+  h3,
+  .h3 {
+    font-size: var(--h3);
+  }
+  h4,
+  .h4 {
+    font-size: var(--h4);
+  }
+  h5,
+  .h5 {
+    font-size: var(--h5);
+  }
+  h6,
+  .h6 {
+    font-size: var(--h6);
+  }
+  a {
+    color: var(--lime);
+  }
+  a:hover {
+    color: var(--cyan);
+    text-decoration: none;
+  }
+  img {
+    width: 100%;
+    max-width: 100%;
+  }
+  figure {
+    margin: 0;
+    padding: 0;
+  }
+  blockquote {
+    margin: 0;
+    padding: 0;
+  }
+  cite {
+    font-style: normal;
+    margin-top: -3px;
+    padding: 0;
+    display: block;
+  }
+  .club {
+    font-size: var(--h5);
+  }
+  .colors {
+    display: flex;
+    gap: 1rem;
+  }
+  .colors > * {
+    width: 3rem;
+    height: 3rem;
+  }
+  .lime {
+    background-color: var(--lime);
+  }
+  .magenta {
+    background-color: var(--magenta);
+  }
+  .magenta50 {
+    background-color: var(--magenta50);
+  }
+  .white {
+    background-color: var(--white);
+    border: 1px solid var(--black);
+  }
+  .tan {
+    background-color: var(--tan);
+  }
+  .teal {
+    background-color: var(--teal);
+    border: 1px solid var(--white);
+  }
+  .magenta50 {
+    background-color: var(--magenta50);
+  }
+  .cyan {
+    background-color: var(--cyan);
+  }
+  .black {
+    background-color: var(--black);
+  }
+}
+@layer mobile {
+  .wrapper {
+    max-width: 375px;
+    margin: 0 auto;
+  }
+  header {
+    margin-top: 2rem;
+    margin-bottom: 3rem;
+    text-align: center;
+  }
+  header img {
+    max-width: 150px;
+  }
+  main {
+    margin-bottom: 4rem;
+  }
+  .date {
+    color: var(--tan);
+  }
+  .club {
+    color: var(--lime);
+    font-size: var(--h5);
+  }
+  .imggroup {
+    margin-top: 2rem;
+  }
+  .star {
+    width: 18px;
+  }
+  footer {
+    text-transform: uppercase;
+    margin-top: 5rem;
+  }
+}
+@layer tablet {
+  @media (min-width: 800px) {
+    .wrapper {
+      max-width: 800px;
+    }
+    main {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+    }
+    main h1 {
+      /* grid-row-start grid-column-start grid-row-end grid-column-end*/
+      grid-area: 1 / 1 / 2 / 4;
+    }
+    aside {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+    }
+  }
+}
+@layer desktop {
+  @media (min-width: 980px) {
+    .wrapper {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 0 2rem;
+    }
+    /* .wrapper > * {
+      border: 1px solid white;
+    } */
+    main {
+      display: block;
+      grid-area: 1/2/5/3;
+      padding-top: 9rem;
+    }
+  }
+}
