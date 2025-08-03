@@ -22,9 +22,6 @@
   .imggroup {
     margin-top: 2rem;
   }
-  .star {
-    width: 18px;
-  }
 }
 @layer tablet {
   @media (min-width: 800px) {

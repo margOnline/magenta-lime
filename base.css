@@ -190,4 +190,7 @@
     color: var(--cyan);
     border-color: var(--cyan);
   }
+  .star {
+    width: 18px;
+  }
 }

@@ -41,9 +41,6 @@
   .imggroup {
     margin-top: 2rem;
   }
-  .star {
-    width: 18px;
-  }
   .button-soldout {
     color: var(--magenta50);
     border-color: var(--magenta50);

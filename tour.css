@@ -1,0 +1,130 @@
+@layer mobile {
+  body {
+    background: var(--gradient);
+    font-family: var(--ff-serif);
+  }
+  .album {
+    border: 2px solid var(--cyan);
+    max-width: 500px;
+    margin: 2rem auto;
+    padding: 1rem;
+    text-align: center;
+  }
+  .album h1 {
+    font-family: var(--ff-serif);
+    text-transform: uppercase;
+    color: var(--lime);
+    font-size: var(--h4);
+    font-weight: 300;
+    margin: 1rem 0;
+  }
+  .album h2 {
+    font-family: var(--ff-cursive);
+    margin: 0;
+    font-size: var(--h6);
+  }
+  table {
+    max-width: 500px;
+    width: 100%;
+    margin: 0 auto;
+    font-family: var(--ff-cursive);
+    border-collapse: collapse;
+  }
+  caption {
+    visibility: collapse;
+  }
+  th,
+  td {
+    padding: 1rem 0;
+  }
+  th {
+    text-align: left;
+    font-family: var(--ff-sans-serif);
+    border-bottom: 1px solid var(--grey);
+    color: var(--grey);
+  }
+  td:last-of-type {
+    font-family: var(--ff-serif);
+    color: var(--magenta);
+    font-weight: 600;
+  }
+  .featured-img {
+    display: none;
+  }
+  .reviews {
+    margin: 2rem auto;
+    text-align: center;
+    max-width: 500px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    justify-content: center;
+    gap: 2rem;
+  }
+}
+@layer tablet {
+  @media (min-width: 700px) {
+    .reviews {
+      width: 540px;
+      border: 2px solid var(--cyan);
+      grid-template-columns: repeat(6, 90px);
+      grid-template-rows: 3;
+    }
+    .featured-img {
+      display: inline-block;
+    }
+    .featured-img img {
+      border: 1px solid var(--white);
+    }
+    .reviews figure:first-of-type {
+      order: 1;
+      grid-row: 1/2;
+      grid-column: 1/4;
+      justify-self: end;
+      padding: 1rem 5rem 0 5rem;
+    }
+    .reviews figure:nth-of-type(2) {
+      order: 1;
+      grid-row: 1/2;
+      grid-column: 4/7;
+      justify-self: start;
+      padding: 1rem 3.5rem 0 3.5rem;
+    }
+    .reviews figure:nth-of-type(3) {
+      order: 3;
+      grid-row: 3/4;
+      grid-column: 1/4;
+      justify-self: end;
+      padding: 0 2.5rem 1rem -1rem;
+      margin-bottom: 1rem;
+    }
+    .reviews figure:nth-of-type(4) {
+      order: 3;
+      grid-row: 3/4;
+      grid-column: 4/7;
+      justify-self: start;
+      padding: 0 1rem;
+    }
+  }
+  .reviews .featured-img {
+    order: 2;
+    grid-column: span 2;
+  }
+}
+@layer desktop {
+  @media (min-width: 1000px) {
+    .reviews {
+      display: block;
+      position: relative;
+      width: 200px;
+    }
+    .reviews figure {
+      padding: 0;
+      margin: 1rem 0;
+      justify-self: center;
+    }
+    .reviews .featured-img {
+      position: relative;
+      right: 1.5rem;
+    }
+  }
+}
