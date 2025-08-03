@@ -13,11 +13,11 @@
     --teal: #2e6d81;
     --cyan: #7de6f4;
     --black: #050d14;
-    --gradient: linear-gradient(180deg, var(--black), 0%, var(--teal));
+    --gradient: linear-gradient(180deg, var(--black) 0%, var(--teal) 100%);
 
-    --ff-main: 'Poppins', 'sans-serif';
-    --ff-serif: 'Cormorant Garamond', serif;
-    --ff-cursive: 'Pacifico', cursive;
+    --ff-sans-serif: 'Poppins', 'sans-serif';
+    --ff-serif: 'Cormorant Garamond', 'serif';
+    --ff-cursive: 'Pacifico', 'cursive';
 
     /* font scale */
     --base-size: 1rem;
@@ -38,7 +38,7 @@
   }
   body {
     background-color: var(--teal);
-    font-family: var(--ff-main);
+    font-family: var(--ff-sans-serif);
     font-weight: 300;
     line-height: 1.75;
     color: var(--white);
