@@ -44,23 +44,6 @@
   .star {
     width: 18px;
   }
-  .button-primary {
-    display: inline-block;
-    text-align: center;
-    font-weight: 600;
-    padding: 1rem 2rem;
-    border: 2px solid var(--magenta);
-    border-radius: 10px;
-    color: var(--magenta);
-    text-transform: uppercase;
-    text-decoration: none;
-    white-space: nowrap;
-    width: 150px;
-  }
-  .button-primary:hover {
-    color: var(--cyan);
-    border-color: var(--cyan);
-  }
   .button-soldout {
     color: var(--magenta50);
     border-color: var(--magenta50);
@@ -71,24 +54,5 @@
       transparent calc(50% + 2px)
     );
     pointer-events: none;
-  }
-  footer {
-    text-align: center;
-  }
-
-  footer ul {
-    padding: 0;
-    margin: 1rem 0;
-    display: flex;
-    flex-flow: row wrap;
-    justify-content: center;
-    align-items: center;
-    gap: 2rem;
-  }
-  .socials svg {
-    fill: var(--lime);
-  }
-  .socials svg:hover {
-    fill: var(--cyan);
   }
 }
