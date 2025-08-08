@@ -492,14 +492,36 @@
     fill: var(--cyan);
   }
 }
-@media (min-width: 800px) {
-  .wrapper {
-    max-width: 800px;
-    padding: 2rem;
+@layer main-wrapper {
+  @media (max-width: 700px) {
+    .wrapper {
+      min-width: 325px;
+      max-width: 700px;
+      padding: 0 1rem;
+    }
   }
-}
-@media (min-width: 1025px) {
-  .wrapper {
-    max-width: 1200px;
+  @media (min-width: 1025px) {
+    .wrapper {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .main-wrapper {
+      display: grid;
+      gap: 2rem;
+      grid-template-columns: 200px auto 350px;
+    }
+    .cover {
+      order: 2;
+    }
+    .main-wrapper div:last-child {
+      order: 3;
+    }
+    .album {
+      margin-top: 0;
+    }
+    #top {
+      max-width: 850px;
+      margin: 4rem auto;
+    }
   }
 }
