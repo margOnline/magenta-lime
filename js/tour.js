@@ -10,6 +10,8 @@ const songs = [
 
 const playIconContainer = document.getElementById('play-icon')
 const audioPlayerContainer = document.getElementById('audio-player-container')
+const audioElement = audioPlayerContainer.getElementsByTagName('audio')[0]
+audioElement.src = songs[Math.floor(Math.random() * 3)]
 const seekSlider = document.getElementById('seek-slider')
 const volumeSlider = document.getElementById('volume-slider')
 const muteIconContainer = document.getElementById('mute-icon')
